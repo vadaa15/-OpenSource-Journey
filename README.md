@@ -4,7 +4,7 @@ Hello, I am Vadaanya.
 
 I am learning Git, GitHub and open-source development.
 
-My goal is to contribute to real-world software projects.
+My goal is to become a professional software engineer.
 
 ## Skills I Am Learning
 
